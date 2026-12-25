@@ -13,7 +13,7 @@
 
 ## 截图出处
 
-`shots/` 里的 9 张图都是别人作品的网页首屏截图，存成 1200×750，版权归各自作者。
+`shots/` 里的 11 张图都是别人作品的网页首屏截图，存成 1200×750，版权归各自作者。
 
 | 截图 | 作者 | 原链接 |
 |---|---|---|
@@ -26,3 +26,5 @@
 | qq-speed-3d-racing | riba2534（原仓没有许可文件） | https://github.com/riba2534/claude-opus-5-5-demo |
 | lemo-opuscar-39-film-styles | Lemo-Opuscar by Lemomo (LemoLab)，影片画面按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用 | https://github.com/lemomo-ai/lemo-opuscar |
 | mg-styles-15 | Vincent Wei（@VincentWei1021，原仓是 MIT 许可） | https://github.com/Vincentwei1021/mg-styles-15 |
+| millrace-watermill-simulation | The Bugged Dev（@thebuggeddev） | https://x.com/thebuggeddev/status/2105322973527990522 |
+| foil-embossed-greeting-cards | Ann Nguyen（@ann_nnng） | https://x.com/ann_nnng/status/2105844268640420296 |
