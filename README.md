@@ -13,7 +13,7 @@
 
 ## 截图出处
 
-`shots/` 里的 8 张图都是别人作品的网页首屏截图，存成 1200×750，版权归各自作者。
+`shots/` 里的 9 张图都是别人作品的网页首屏截图，存成 1200×750，版权归各自作者。
 
 | 截图 | 作者 | 原链接 |
 |---|---|---|
@@ -25,3 +25,4 @@
 | turbo-kart-rally | BridgeMind（原仓是 MIT 许可） | https://github.com/bridge-mind/turbo-kart-rally |
 | qq-speed-3d-racing | riba2534（原仓没有许可文件） | https://github.com/riba2534/claude-opus-5-5-demo |
 | lemo-opuscar-39-film-styles | Lemo-Opuscar by Lemomo (LemoLab)，影片画面按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用 | https://github.com/lemomo-ai/lemo-opuscar |
+| mg-styles-15 | Vincent Wei（@VincentWei1021，原仓是 MIT 许可） | https://github.com/Vincentwei1021/mg-styles-15 |
