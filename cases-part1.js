@@ -72,7 +72,7 @@ window.CASE_PARTS.push(
 "一个具体的视觉母题（未粘死的玻璃金箔瓷砖）和一套行为规则（可脱落、翻转、飞行、聚合成形），让代码自己算出每一帧，而不是人工摆放动画曲线。\",\"定死「单文件、零外部资源」的硬约束：不许用图片、字" +
 "体或音频文件，逼模型把纹理、光照乃至音效全部程序化生成，这是本站在多个 Opus 5.5 作品里反复见到的炫技公式。\",\"把叙事拆成明确的时间轴节拍（聚形、日转夜、星座成形、螺旋消散），给模型" +
 "一份清楚的分镜脚本，而不是笼统地要求「做个好看的动画」。\"],\"prompt\":{\"available\":false,\"original_excerpt\":\"\",\"source_url\":\"\"" +
-",\",\"language\":\"en\",\"structure_zh\":[\"说明：作者声称 prompt 在视频里『读出』，但复核下载全片逐帧核查并做语音转写后，音轨与画面均未发现对应文字或语音，以下" +
+",\"language\":\"en\",\"structure_zh\":[\"说明：作者声称 prompt 在视频里『读出』，但复核下载全片逐帧核查并做语音转写后，音轨与画面均未发现对应文字或语音，以下" +
 "要点是本站根据成片画面与第三方描述反推，并非对原始 prompt 的转述。\",\"交付形式：单个 HTML 文件，只用 WebGL2 与原生 JS，不使用任何第三方库、图片、字体或音频文件。\"," +
 "\"画面母题：一整面玻璃与金箔马赛克墙，瓷砖并非真正粘死，可以整体脱落、悬浮、翻转、再落回原位。\",\"动画内容：瓷砖聚合成具体形象并整体运动，如会游的鱼、成群的仙鹤与鸽子。\",\"时长与画幅：全片" +
 "约 80 秒，方形画幅。\",\"叙事节拍：包含日转夜、星星连成星座、结尾以螺旋方式让瓷砖散开的收尾。\"],\"reconstructed_zh\":\"（推断：作者声称 prompt 在视频里『读出』" +
@@ -150,7 +150,7 @@ window.CASE_PARTS.push(
 "s\":\"verified\",\"verified_at\":\"2026-09-27\",\"reviewed_at\":\"2026-09-27\",\"no\":12},{\"slug\":\"interactiv" +
 "e-3d-hand-anatomy\",\"title\":\"An interactive 3D hand with bones, muscles, tendons, and layers you " +
 "can peel back\",\"title_zh\":\"摄像头一指，3D手部解剖分层拆给你看\",\"one_liner_zh\":\"指哪疼哪：对着摄像头一指或点一下3D手，就能分层看骨骼肌腱查病因\"" +
-",\",\"category\":\"simulation\",\"tags\":[\"Higgsfield\",\"3D解剖\",\"摄像头交互\",\"WebGL\",\"医疗科普\",\"多模态\"],\"difficulty\":" +
+",\"category\":\"simulation\",\"tags\":[\"Higgsfield\",\"3D解剖\",\"摄像头交互\",\"WebGL\",\"医疗科普\",\"多模态\"],\"difficulty\":" +
 "4,\"wow\":4,\"author\":{\"name\":\"Higgsfield AI\",\"handle\":\"@higgsfield_ai\",\"url\":\"https://x.com/higgsf" +
 "ield_ai\"},\"platform\":\"x\",\"published_at\":\"2026-09-22\",\"source_url\":\"https://x.com/higgsfield_ai/s" +
 "tatus/2102517718754943254\",\"demo_url\":\"\",\"repo_url\":\"\",\"video_url\":\"https://x.com/higgsfield_ai/" +
@@ -198,7 +198,7 @@ window.CASE_PARTS.push(
 "d_at\":\"2026-09-27\",\"no\":13},{\"slug\":\"interactive-video-any-style\",\"title\":\"Interactive video gen" +
 " in whatever art style you want\",\"title_zh\":\"任意画风，纯代码画出的动态场景\",\"one_liner_zh\":\"不用一张图片素材，纯 JS 代码画出" +
 "任意画风的可交互动态场景\",\"category\":\"generative-art\",\"tags\":[\"生成艺术\",\"纯 JS\",\"无资产\",\"可交互动画\",\"CodePen\",\"风格化插画\"]" +
-",\",\"difficulty\":3,\"wow\":3,\"author\":{\"name\":\"Chetaslua\",\"handle\":\"@chetaslua\",\"url\":\"https://x.com/" +
+",\"difficulty\":3,\"wow\":3,\"author\":{\"name\":\"Chetaslua\",\"handle\":\"@chetaslua\",\"url\":\"https://x.com/" +
 "chetaslua\"},\"platform\":\"x\",\"published_at\":\"2026-09-22\",\"source_url\":\"https://x.com/chetaslua/sta" +
 "tus/2102501773705670994\",\"demo_url\":\"https://codepen.io/editor/ChetasLua/pen/01a0cadf-5b81-756f-" +
 "8647-8cf5a47e7adf\",\"repo_url\":\"\",\"video_url\":\"https://x.com/chetaslua/status/2102501773705670994" +
@@ -248,7 +248,7 @@ window.CASE_PARTS.push(
 "/lens.lab.sael.net\",\"repo_url\":\"\",\"video_url\":\"https://x.com/RyanSael/status/2102591147927654847" +
 "/video/1\",\"model_claim\":{\"quote\":\"I asked Opus 5.5 to explain camera focus by building an intera" +
 "ctive lens lab\",\"url\":\"https://x.com/RyanSael/status/2102591147927654847\",\"verified\":\"confirmed\"" +
-",\",\"plan\":\"API\",\"harness\":\"other\"},\"what_it_is_zh\":\"Ryan Sael 给 Opus 5.5 出的题目是：做一个能动手玩的镜头实验室，把相机对焦" +
+",\"plan\":\"API\",\"harness\":\"other\"},\"what_it_is_zh\":\"Ryan Sael 给 Opus 5.5 出的题目是：做一个能动手玩的镜头实验室，把相机对焦" +
 "讲清楚。成品把一支镜头剖开摆在屏幕上，拖动对焦环时，镜筒里的镜片组前后滑动，一片发光的焦平面随之在一个微缩场景里来回扫过，只有落在这层薄片上的物体是清晰的。读者还可以换光圈、换远近不同的拍摄对" +
 "象，直接看到清晰范围怎样变厚变薄。\",\"why_impressive_zh\":[\"它不是一段预录动画，而是一套联动的光学系统：对焦环、镜片位移、焦平面位置和清晰范围互相牵动，改一处全局跟着变，" +
 "模型得同时处理物理关系和交互设计。\",\"题目是“解释对焦”而不是“做个 3D 场景”，用什么场景、什么可视化手段让外行一眼看懂，都由模型自己决定，考验的是教学设计能力。\",\"作者自述从一条提示" +
@@ -294,7 +294,7 @@ window.CASE_PARTS.push(
 "n\":\"unknown\",\"harness\":\"unknown\"},\"what_it_is_zh\":\"Letters Abroad 是一款通过与 AI 笔友互寄书信来学外语的应用：用户用目标语" +
 "言（如西班牙语、法语）写信，AI 笔友顺着上下文回信，并在语境里悄悄纠正用词和语法。作者 Anshu 曾是苹果的 UI/UX 设计师，此前先后用 Astra、Fable 两个模型给这款应用的官" +
 "网和 App 界面做过设计但都不满意，Opus 5.5 发布后几小时内就做出了她认可的视觉方案，包括官网首页的手写书信拼贴风格，以及 App 内把每位笔友的通信记录呈现成信封礼盒卡片的界面。\"" +
-",\",\"why_impressive_zh\":[\"作者是有苹果 UI/UX 背景的设计师，对视觉要求苛刻：过去一周里先用 Astra 做了一版原型不满意，又换 Fable 还是不满意，换成 Opu" +
+",\"why_impressive_zh\":[\"作者是有苹果 UI/UX 背景的设计师，对视觉要求苛刻：过去一周里先用 Astra 做了一版原型不满意，又换 Fable 还是不满意，换成 Opu" +
 "s 5.5 后几小时就做出让她满意的设计，三个模型在同一个真实产品上被直接对照。\",\"官网落地页把木纹桌面、旅行实景照片、课堂笔记纸和邮票贴纸拼成一幅怀旧书信主题的视觉拼贴，标题用手写体强调「" +
 "flustered」到「fluent」的转变，整体质感更接近人工排版而不是模板化的 SaaS 落地页。\",\"从推文配图看，App 内把每位笔友的通信记录做成带真实厚度感的信封卡片——西语笔友配" +
 "红丝带蝴蝶结、法语笔友配蜡封，这种接近实物质感的拟真渲染，正是以往模型常做得很平、很塑料感的地方。\",\"第三方案例站 ohmyopus 与开源社区整理的 Opus 5.5 前端作品合集都独立收" +
@@ -348,7 +348,7 @@ window.CASE_PARTS.push(
 " 1 小时 37 分钟，被问到费用时回答折合约 15 美元的 API 开销，这让「Minecraft 测试」有了可对比的基准。\"],\"tech_stack\":[{\"name\":\"Claude " +
 "Opus 5.5（Max effort）\",\"role\":\"从两句提示词到可玩成品的全部编码，作者自述耗时 1 小时 37 分钟\"},{\"name\":\"WebGL\",\"role\":\"浏览器端实" +
 "时 3D 渲染（第三方合集 frontier-games 标注为 WebGL，作者未公开源码，具体版本与是否用 Three.js 属推断范围）\"},{\"name\":\"自定义 GLSL 着色器\"" +
-",\",\"role\":\"太阳阴影、体积光束、天空与云、水面反射和焦散等「高级着色器」效果（提示词明确要求；具体实现为推断）\"},{\"name\":\"区块化体素地形 + 种子噪声生成\",\"role\":\"" +
+",\"role\":\"太阳阴影、体积光束、天空与云、水面反射和焦散等「高级着色器」效果（提示词明确要求；具体实现为推断）\"},{\"name\":\"区块化体素地形 + 种子噪声生成\",\"role\":\"" +
 "按区块生成沙滩、海岛、雪山、松林等地形，界面显示区块数和世界种子（推断）\"},{\"name\":\"浏览器本地存储\",\"role\":\"保存玩家对世界的改动，界面文字写明存在本浏览器中（用 loca" +
 "lStorage 还是 IndexedDB 为推断）\"}],\"techniques_zh\":[\"极简提示 + 最高 effort：只写目标和质量标准，把技术选型交给模型，用 Max 档位换来一" +
 "个半小时的自主实现与自查。\",\"用一句「质量锚点」代替功能清单：「尽可能真实、漂亮」会把模型的精力引向光照、水面、天空这些最决定观感的系统，比罗列二十个功能更容易出彩。\",\"把关键参数做成游戏" +
@@ -387,7 +387,7 @@ window.CASE_PARTS.push(
 "es\",\"url\":\"https://github.com/OminousIndustries\"},\"platform\":\"github\",\"published_at\":\"2026-09-22" +
 "\",\"source_url\":\"https://github.com/OminousIndustries/OpusSkate\",\"demo_url\":\"https://dra1ex.githu" +
 "b.io/opus-skate-web/\",\"repo_url\":\"https://github.com/OminousIndustries/OpusSkate\",\"video_url\":\"\"" +
-",\",\"model_claim\":{\"quote\":\"C++ Skate Game by Opus 5.5\",\"url\":\"https://github.com/OminousIndustries" +
+",\"model_claim\":{\"quote\":\"C++ Skate Game by Opus 5.5\",\"url\":\"https://github.com/OminousIndustries" +
 "/OpusSkate\",\"verified\":\"confirmed\",\"plan\":\"unknown\",\"harness\":\"other\"},\"what_it_is_zh\":\"OpusSkat" +
 "e 是开发者 Bijan Bowen 发布的一个单文件 C++ 3D 滑板游戏，仓库简介直接写明由 Claude Opus 5.5 完成，源码注释里则把这个游戏称作《Concrete Jung" +
 "le》，背景设定在一个虚构的早 2000 年代纽约街区。整份代码只有一个 skate.cpp 文件，用 SDL2 加 OpenGL 3.3 搭渲染管线，建筑纹理、像素字体、音效和背景音乐全部由" +
@@ -421,7 +421,7 @@ window.CASE_PARTS.push(
 "以连招的 manual/nose manual，按键要能在游戏内查到。\\n5. 城市要有生活感：会走动的行人、飞的鸽子、按红绿灯走的车流。\\n\\n交付形式：单个 .cpp 文件，能在三大平台各" +
 "用一行编译命令编译通过并直接运行，附 --fullscreen / --mute / --res 这类命令行选项。\"},\"how_to_reproduce_zh\":[\"选工具：用 Claude" +
 " Code 或 claude.ai 里能连续输出长文件的对话，模型选 Opus 5.5，effort 调到高档——单文件近 5000 行、涉及图形/音频/物理，是需要长时间保持一致性的任务。\"" +
-",\",\"提前定好技术栈红线：像 OpusSkate 一样在提示词里写死「只用 SDL2+OpenGL」「禁止外部资源文件」，避免模型去引入现成引擎或外部素材抄近路。\",\"把玩法拆成清单喂给模型：核" +
+",\"提前定好技术栈红线：像 OpusSkate 一样在提示词里写死「只用 SDL2+OpenGL」「禁止外部资源文件」，避免模型去引入现成引擎或外部素材抄近路。\",\"把玩法拆成清单喂给模型：核" +
 "心移动、起跳、flip/grab/grind 分类技巧、连招系统、城市氛围元素，一条条列出比一句「做个滑板游戏」更不容易漏项。\",\"要求代码文件开头自带「使用说明」：标题、三平台编译命令、运行" +
 "参数、按键表，方便别人不用问你也能编译运行，这也是本案例里能被第三方直接接手的关键。\",\"本地按注释里的三条编译命令验证：确认 g++/clang++ 配好 SDL2 开发库后能在自己的系统上" +
 "编译通过，跑起来后逐项对照按键表验证每种技巧都能触发。\",\"找一台没装过依赖的机器（或请朋友）重新编译一遍，暴露头文件路径、库版本这类只在你本机才成立的隐藏依赖。\",\"想要浏览器可玩版本，可以" +
